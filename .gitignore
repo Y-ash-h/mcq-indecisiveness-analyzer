@@ -1,0 +1,1 @@
+.env\nvenv/\n.venv/\n__pycache__/\n*.h5
